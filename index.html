@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Beyond Boundaries</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Oswald:wght@400;500&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-globe"></i>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#">International</a></li>
+                <li><a href="#">South America</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="auth-links">
+            <a href="#">Log In</a>
+            <a href="#">Sign Up</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <!-- Connecting dotted line for circular images -->
+        <svg class="dotted-line" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+            <path d="M 350 40 Q 250 120 120 80 T -50 200" fill="transparent" stroke="#222" stroke-width="2" stroke-dasharray="8,8" />
+        </svg>
+
+        <div class="hero-content">
+            <h1>Travel Beyond<br>Boundaries</h1>
+            
+            <div class="hero-buttons">
+                <button class="btn-yellow">Discover more</button>
+                <div class="play-video-wrapper">
+                    <button class="btn-red-play"><i class="fa-solid fa-play"></i></button>
+                    <span class="video-text">Watch our video</span>
+                </div>
+            </div>
+
+            <div class="search-bar">
+                <div class="search-field">
+                    <span>Choose destination</span>
+                    <i class="fa-solid fa-caret-down"></i>
+                </div>
+                <div class="search-field">
+                    <span>Select dates</span>
+                    <i class="fa-solid fa-caret-down"></i>
+                </div>
+                <div class="search-field">
+                    <span>Add Members</span>
+                    <i class="fa-solid fa-caret-down"></i>
+                </div>
+                <div class="search-field border-none">
+                    <span>Pick-Up Location</span>
+                    <i class="fa-solid fa-caret-down"></i>
+                </div>
+                <button class="btn-search-go"><i class="fa-solid fa-play"></i></button>
+            </div>
+        </div>
+
+        <!-- Circular Images Top Right -->
+        <div class="circle-images">
+            <div class="circle-img circle-1">
+                <img src="https://images.unsplash.com/photo-1542401886-65d6c61db217?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=200" alt="Desert">
+            </div>
+            <div class="circle-img circle-2">
+                <img src="https://images.unsplash.com/photo-1541410965313-d53b3c16ef17?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=300" alt="Hiking">
+            </div>
+            <div class="circle-img circle-3">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=200" alt="Beach">
+            </div>
+        </div>
+    </section>
+
+    <!-- International Section -->
+    <section class="destination-section">
+        <div class="cards-container">
+            <div class="location-card card-tall">
+                <img src="https://images.unsplash.com/photo-1543783207-ec64e4d95325?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400" alt="Spain">
+                <div class="card-footer">
+                    <h4>Spain</h4>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="location-card card-shifted">
+                <img src="https://images.unsplash.com/photo-1555881400-74d7acaacd8b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400" alt="Portugal">
+                <div class="card-footer">
+                    <h4>Portugal</h4>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="location-card card-tall">
+                <img src="https://images.unsplash.com/photo-1589909202802-8f4aadce1849?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400" alt="Argentina">
+                <div class="card-footer">
+                    <h4>Argentina</h4>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="info-container">
+            <h2 class="section-title">International</h2>
+            <p class="section-desc">
+                International tourism is tourism that<br>
+                crosses national<br>
+                borders. Globalization has made tourism<br>
+                a popular global leisure activity.
+            </p>
+            <ul class="stats-list">
+                <li>50+ Destinations</li>
+                <li>200+ Hotels</li>
+            </ul>
+            <button class="btn-yellow discover-more-sm">Discover more</button>
+        </div>
+    </section>
+
+    <!-- Google Reviews Section -->
+    <section class="reviews-section">
+        <h2>Google Reviews</h2>
+        <div class="carousel-container">
+            <button class="nav-arrow left-arrow"><i class="fa-solid fa-play fa-flip-horizontal"></i></button>
+            <div class="review-slides">
+                <div class="review-box side-box"></div>
+                <div class="review-box center-box"></div>
+                <div class="review-box side-box"></div>
+            </div>
+            <button class="nav-arrow right-arrow"><i class="fa-solid fa-play"></i></button>
+        </div>
+    </section>
+
+    <!-- Scroll Animations Script -->
+    <script src="script.js"></script>
+</body>
+</html>
